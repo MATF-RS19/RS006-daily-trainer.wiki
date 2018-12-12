@@ -8,3 +8,9 @@ plan: rad sa fajlovima gde cemo skladistiti podatke
 
 4.12.2018- dodat je graficki interfejs za grafike pomocu biblioteke QCustomPlot koji prima podatke iz fajlova pomocu .qrc resursa
 plan:osposobiti glavne funkcije za pamcenje vrednosti 
+
+10.12.2018 - znatno je sredjen graficki iterfejs. Dugmici su zaobljeni, obojeni. Izabran lepsi font. Dodato jos dosta sitnih grafickih detalja.
+plan: postavljanje pozadine i obrada dadatnog interfejsa koji je u izradi
+
+12.12.2018. - zbog popravljanja logike koda jedan interfejs je izdeljen na dva. Odradjene sve osnovne funkcionalnosti i akcije za oba.
+plan: dorada funkcionalnosti za ova dva interfejsa i njihovo stilsko sredjivanje.
