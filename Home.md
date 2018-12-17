@@ -14,3 +14,6 @@ plan: postavljanje pozadine i obrada dadatnog interfejsa koji je u izradi
 
 12.12.2018. - zbog popravljanja logike koda jedan interfejs je izdeljen na dva. Odradjene sve osnovne funkcionalnosti i akcije za oba.
 plan: dorada funkcionalnosti za ova dva interfejsa i njihovo stilsko sredjivanje.
+
+17.12.2018- dodata stoperica i cuvanje njene vrednosti u fajl, dodat padajuci meni u statistiku
+plan:srediti dijagrame
