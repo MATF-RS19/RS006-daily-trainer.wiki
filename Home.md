@@ -16,4 +16,7 @@ plan: postavljanje pozadine i obrada dadatnog interfejsa koji je u izradi
 plan: dorada funkcionalnosti za ova dva interfejsa i njihovo stilsko sredjivanje.
 
 17.12.2018- dodata stoperica i cuvanje njene vrednosti u fajl, dodat padajuci meni u statistiku
-plan:srediti dijagrame
+plan:srediti grafike
+
+21.12.2018- podesene neke funkcionalnosti kod grafika i sredjen deo koda 
+Plan:urediti interfejs i upisivanje u fajl
