@@ -19,4 +19,7 @@ plan: dorada funkcionalnosti za ova dva interfejsa i njihovo stilsko sredjivanje
 plan:srediti grafike
 
 21.12.2018- podesene neke funkcionalnosti kod grafika i sredjen deo koda 
-Plan:urediti interfejs i upisivanje u fajl
+Plan:urediti interfejs i upisivanje u fajl.
+
+24.12.2018 - dodati su gifovi i neke slike. Odredjen nacin na osnovu kog ce se odredjivati naredni treninzi. Zavrsen rad sa fajlovima/ Doradjeno mnogo sitnijih izmena poput provera loseg unosa korisnika.
+Plan: uredjivanje interfejsa i rad sa graficima. 
