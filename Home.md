@@ -21,7 +21,11 @@ plan:srediti grafike
 21.12.2018- podesene neke funkcionalnosti kod grafika i sredjen deo koda 
 Plan:urediti interfejs i upisivanje u fajl.
 
-24.12.2018 - dodati su gifovi i neke slike. Odredjen nacin na osnovu kog ce se odredjivati naredni treninzi. Zavrsen rad sa fajlovima/ Doradjeno mnogo sitnijih izmena poput provera loseg unosa korisnika.
+24.12.2018 - dodati su gifovi i neke slike. Odredjen nacin na osnovu kog ce se odredjivati naredni treninzi. Zavrsen rad sa fajlovima. Doradjeno mnogo sitnijih izmena poput provera loseg unosa korisnika.
 Plan: uredjivanje interfejsa i rad sa graficima. 
+
 27.12.2018- dodata opcija slobodnog dana nakon odradjenih odredjeni broj dana, zavrseno sve vezano za grafike
 Plan: dodati opciju jezika i help za aplikaciju
+
+04.01.2019. - dodato help i back dugme za svaki prozor. Delimicno sredjena struktura koda, kao i sam kod u vidu komentara. Dodato mnogo sitnijih provera, radi lakseg rada korisnika.
+Plan: ispravljanje sitnijih problema vezano za same grafike i bacanje akcenta na strukturiranje koda.
