@@ -29,3 +29,6 @@ Plan: dodati opciju jezika i help za aplikaciju
 
 04.01.2019. - dodato help i back dugme za svaki prozor. Delimicno sredjena struktura koda, kao i sam kod u vidu komentara. Dodato mnogo sitnijih provera, radi lakseg rada korisnika.
 Plan: ispravljanje sitnijih problema vezano za same grafike i bacanje akcenta na strukturiranje koda.
+
+04.01-13.01- popravljani detalji, napisan README.md, sredjen interfejs
+Plan: ODBRANITI USPESNO PROJEKAT :)
